@@ -25,7 +25,6 @@ public class SlidingWindowMaximum {
 				 start++;
 			}
 			int max = Collections.max(list);
-
             result.add(max);
 		}
 		
@@ -64,7 +63,6 @@ public class SlidingWindowMaximum {
 		return result;
 		
 	}
-	
 	
 	public static void main(String[] args) {
 		int[] nums = {1,2,1,0,4,2,6};
